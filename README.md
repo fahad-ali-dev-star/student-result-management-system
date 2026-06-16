@@ -60,8 +60,7 @@ Sign up → you'll automatically get **admin** role → explore everything!
 
 ```
 Project:  student-result-management
-URL:      https://nmtwmdmtivnjweohlpms.supabase.co
-Region:   ap-south-1 (Mumbai — closest to Pakistan)
+
 ```
 
 The `.env` file already has the Supabase URL and anon key.
